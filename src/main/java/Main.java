@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class AddressBuilder {
+public class Main {
     public static void main(String[] args) {
         Scanner myScanner = new Scanner(System.in);
         StringBuilder builder = new StringBuilder();
