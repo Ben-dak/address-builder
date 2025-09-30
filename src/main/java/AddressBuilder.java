@@ -7,12 +7,26 @@ public class AddressBuilder {
 
         System.out.println("Please provide the following info: ");
 
-        System.out.println("Full name: ");
+        System.out.print("Enter Full name: ");
         String input = myScanner.nextLine();
 
-        //Building output
         builder.append(input + "\n\n");
         builder.append("Billing Address: ");
+
+        System.out.println("Enter building street: ");
+        input = myScanner.nextLine();
+
+        builder.append(input + "\n");
+
+        System.out.print("Enter city: ");
+        input = myScanner.nextLine();
+        builder.append(input + " , ");
+        System.out.print("Enter state: ");
+        input = myScanner.nextLine();
+        builder.append(input + " ");
+        System.out.print("Enter zip code: ");
+        input = myScanner.nextLine();
+        builder.append(input + "\n");
 
         System.out.println("------ OUTPUT ------");
         System.out.println(builder.toString());
